@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commuta – Smarter school runs</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen w-full bg-slate-950 text-white">
+    <!-- Sticky navigation bar -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-slate-900/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-2">
+          <img src="./logo.png" alt="Commuta logo" class="h-8 w-8 rounded-lg" />
+          <span class="font-bold tracking-tight text-lg">Commuta</span>
+        </a>
+        <!-- Navigation links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+          <a href="#what" class="hover:text-white">What it is</a>
+          <a href="#how" class="hover:text-white">How it works</a>
+          <a href="#safety" class="hover:text-white">Safety</a>
+          <a href="#founder" class="hover:text-white">Founder</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </nav>
+        <!-- Call to action button -->
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-3 py-2 text-sm font-semibold text-slate-900 hover:bg-emerald-400 transition">
+          Join waitlist
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero section -->
+    <section class="relative overflow-hidden py-20">
+      <!-- Faint background glow -->
+      <div class="absolute inset-0 -z-10 opacity-40 pointer-events-none">
+        <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-emerald-400/20 blur-3xl"></div>
+        <div class="absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-sky-400/20 blur-3xl"></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300">
+            MVP in development — pilot with schools soon
+          </span>
+          <h1 class="mt-4 text-4xl sm:text-6xl font-semibold leading-tight tracking-tight">
+            Smarter school runs.
+            <span class="block text-emerald-300">Parent‑powered carpooling.</span>
+          </h1>
+          <p class="mt-4 text-lg text-slate-300">
+            Commuta is a community ride‑sharing platform for schools. Parents coordinate safe, vetted carpool rides so fewer cars crowd the gates—and every student gets to class on time.
+          </p>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="#contact" class="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-5 py-3 font-medium text-slate-900 hover:bg-emerald-400 transition">
+              Join the waitlist
+            </a>
+            <a href="#what" class="inline-flex items-center justify-center rounded-xl border border-white/15 px-5 py-3 font-medium text-white hover:bg-white/5 transition">
+              Learn more
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What it is section -->
+    <section id="what" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <h3 class="font-semibold text-lg mb-2">For Parents</h3>
+          <p class="text-slate-300 text-sm">Share rides with trusted families, split fuel costs, and save time on school runs.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <h3 class="font-semibold text-lg mb-2">For Schools</h3>
+          <p class="text-slate-300 text-sm">Reduce drop‑off congestion and improve punctuality with verified, community‑led transport.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <h3 class="font-semibold text-lg mb-2">For Students</h3>
+          <p class="text-slate-300 text-sm">Reliable lifts to classes & activities—organized, safe, and on schedule.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works section -->
+    <section id="how" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="max-w-3xl">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">How it works</h2>
+        <ol class="mt-6 space-y-4 text-slate-200 list-decimal list-inside">
+          <li>Create a private school community with admin approval.</li>
+          <li>Parents post rides they can offer or request for specific times and routes.</li>
+          <li>The app matches nearby families; confirm seats and see live ETAs.</li>
+          <li>Optional cost‑sharing and badges for reliable drivers.</li>
+        </ol>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <div class="text-slate-300 text-sm mb-1">Local routes</div>
+          <div class="text-xl font-semibold">≈2&nbsp;km focus</div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <div class="text-slate-300 text-sm mb-1">On‑time arrivals</div>
+          <div class="text-xl font-semibold">Live ETA</div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+          <div class="text-slate-300 text-sm mb-1">Trust &amp; safety</div>
+          <div class="text-xl font-semibold">Vetted groups</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety section -->
+    <section id="safety" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Safety first</h2>
+          <p class="mt-4 text-slate-300">Commuta is designed around school‑first safety and transparency:</p>
+          <ul class="mt-4 space-y-2 text-slate-200 list-disc list-inside">
+            <li>Closed communities with admin &amp; school oversight</li>
+            <li>Parent identity verification and car details on file</li>
+            <li>Shared itineraries and pickup PINs</li>
+            <li>Optional insurance &amp; driver guidelines (in progress)</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-semibold">Pilot program</h3>
+          <p class="mt-2 text-slate-300 text-sm">We’re preparing a small pilot with a partner school to validate safety flows, insurance options, and parent experience.</p>
+          <div class="mt-4 text-sm text-slate-400">Want your school to be considered?</div>
+          <a href="#contact" class="mt-3 inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2 font-medium text-slate-900 hover:bg-emerald-400 transition">
+            Get in touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder section -->
+    <section id="founder" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2">
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Founder</h2>
+          <p class="mt-4 text-slate-300">
+            <span class="font-medium">Dusan Zabrodsky</span> — student builder and founder of Commuta. Focused on turning ideas into working MVPs fast, with a track record in hackathons and school tech projects. Currently developing Commuta with a school‑first approach and a small early adopter group.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-3 text-sm">
+            <a class="rounded-xl border border-white/15 px-3 py-2 hover:bg-white/5" href="mailto:Dusan.Zabrodsky@gmail.com">Dusan.Zabrodsky@gmail.com</a>
+            <a class="rounded-xl border border-white/15 px-3 py-2 hover:bg-white/5" href="https://www.linkedin.com/in/dusan-zabrodsky-6584b7313" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-semibold">Advisors &amp; partners</h3>
+          <p class="mt-2 text-slate-300 text-sm">We’re speaking with school administrators, parents, and insurers to shape a safe, practical pilot. If you’d like to help, reach out.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Waitlist section -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-white/10 to-white/5 p-6 sm:p-10">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Join the waitlist</h2>
+        <p class="mt-2 text-slate-300">Schools and parents—sign up for launch updates and pilot opportunities.</p>
+        <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="return handleWaitlistSubmit(event)">
+          <input id="waitlistEmail" type="email" required placeholder="you@school.edu" class="w-full sm:max-w-md rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-400/60" />
+          <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-5 py-3 font-medium text-slate-900 hover:bg-emerald-400 transition">
+            Request invite
+          </button>
+        </form>
+        <p class="mt-3 text-xs text-slate-400">We’ll only use your email to contact you about Commuta.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-slate-400">© <span id="year"></span> Commuta. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-sm text-slate-400">
+          <a href="#" class="hover:text-white">Privacy</a>
+          <a href="#" class="hover:text-white">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Fill the current year in the footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Handle waitlist form submission
+      function handleWaitlistSubmit(event) {
+        event.preventDefault();
+        const email = document.getElementById('waitlistEmail').value;
+        if (!email) return false;
+        const subject = encodeURIComponent('Commuta Waitlist');
+        const body = encodeURIComponent(`Hi Commuta,%0A%0APlease add me to the waitlist. My email is ${email}.`);
+        window.location.href = `mailto:Dusan.Zabrodsky@gmail.com?subject=${subject}&body=${body}`;
+        return false;
+      }
+    </script>
+  </body>
+</html>
